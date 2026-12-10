@@ -1,0 +1,18 @@
+# Godot 4+ engine cache
+.godot/
+
+# Exported builds
+build/
+export/
+exports/
+*.aab
+*.apk
+
+# Android SDK / Gradle leftovers
+.android/
+android/build/
+.gradle/
+
+# OS noise
+.DS_Store
+Thumbs.db
